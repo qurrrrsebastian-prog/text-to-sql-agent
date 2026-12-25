@@ -1,7 +1,7 @@
 """database.py — SQLite persistence for the Text-to-SQL Agent.
 
 Stores query history, a cached schema and an audit log in `app.db`. This is
-separate from the queried demo database (data/rkari_sales.db).
+separate from the queried demo database (data/sample_sales.db).
 
 Author: Avatar Putra Sigit | GitHub: qurrrrsebastian-prog
 """

@@ -22,7 +22,7 @@ from ui_components import render_footer, render_header, render_status_badge
 
 st.set_page_config(page_title="Text-to-SQL Agent", layout="wide", page_icon="🗣️")
 
-DB_PATH = os.path.join(os.path.dirname(__file__), "data", "rkari_sales.db")
+DB_PATH = os.path.join(os.path.dirname(__file__), "data", "sample_sales.db")
 PAGE_SIZE = 50
 
 db.init_db()
