@@ -1,70 +1,33 @@
-# Project #12 — Text-to-SQL Agent
+# Text-to-SQL Agent
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=flat" />
-</p>
+Ask a sample sales database a question in plain language. The app writes the SQL, lets you read and edit it, then runs it and shows a table.
 
-> Konversi natural language ke query SQL otomatis. Untuk non-technical users yang butuh data dari database tanpa nulis SQL.
+A learning project from June 2026, built with AI assistance.
 
----
+## What it does
 
-## Demo Langsung
+- Only a single `SELECT` or `WITH` statement can run. Anything else is blocked.
+- Schema browser, query history you can run again, and CSV export.
+- You can still write and run SQL by hand without an API key.
 
-[![Deploy to Streamlit Cloud](https://img.shields.io/badge/Deploy-Streamlit%20Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=qurrrrsebastian-prog/text-to-sql-agent)
+## Good to know
 
-**Tech Stack:** `LangChain` · `SQLite` · `Google Gemini API` · `Streamlit`
+The database is created by `data/setup_db.py`. All company names and figures in it are fictional.
 
----
+## Run it
 
-## Fitur
-
-| Fitur | Status |
-|-------|--------|
-| NL to SQL query generation | ✅ |
-| Eksekusi query otomatis | ✅ |
-| Hasil dalam tabel interaktif | ✅ |
-| Validasi query safety | ✅ |
-| Database contoh built-in | ✅ |
-| Tema gelap AVA purple | ✅ |
-
----
-
-## Cara Menjalankan
+The AI features need a free [Groq](https://console.groq.com) API key in `GROQ_API_KEY`.
 
 ```bash
 git clone https://github.com/qurrrrsebastian-prog/text-to-sql-agent.git
 cd text-to-sql-agent
 pip install -r requirements.txt
-$env:GEMINI_API_KEY="your_api_key_here"
+export GROQ_API_KEY="your_key"   # PowerShell: $env:GROQ_API_KEY="your_key"
 streamlit run app.py
 ```
 
-## Deploy ke Streamlit Cloud (GRATIS)
+## Built with
 
-1. [share.streamlit.io](https://share.streamlit.io) → Login GitHub
-2. **New app** → Pilih repo ini
-3. Tambahkan secret: `GEMINI_API_KEY`
-4. **Deploy**
+Python, Streamlit, Groq (Llama 3.3 70B), LangChain, SQLite
 
----
-
-## Struktur Project
-
-```
-text-to-sql-agent/
-├── app.py              # Main Streamlit app
-├── requirements.txt    # Dependencies
-├── data/               # Sample database
-├── .streamlit/
-│   └── config.toml    # AVA purple branding
-├── .gitignore
-└── LICENSE            # MIT License
-```
-
----
-
-**Dibuat oleh:** [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
+MIT License · [Avatar Putra Sigit](https://github.com/qurrrrsebastian-prog)
